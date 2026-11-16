@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Percabangan JavaScript</title>
+</head>
+<body>
+    <script>
+
+        //Menentukan Nilai Terbesar Dari Tiga Angka
+        const angka1 = 15;
+        const angka2 = 42;
+        const angka3 = 28;
+        let terbesar;
+
+        if (angka1 >= angka2 && angka1 >= angka3) {
+            terbesar = angka1;
+        } else if (angka2 >= angka1 && angka2 >= angka3) {
+            terbesar = angka2;
+        } else {
+            terbesar = angka3;
+        }
+
+        console.log("Bilangan terbesar adalah: " + terbesar);
+
+
+        // Ubah Nilai Angka Jadi Predikat A B C D
+        const nilai = 82;
+        let predikat;
+
+        if (nilai >= 85) {
+            predikat = "A";
+        } else if (nilai >= 75) {
+            predikat = "B";
+        } else if (nilai >= 60) {
+            predikat = "C";
+        } else {
+            predikat = "D";
+        }
+
+        console.log("Predikat nilai: " + predikat);
+
+        // Tampilkan Hari Dengan Switch, Angka 1-7
+        const angkaHari = 3;
+        let namaHari;
+
+        switch (angkaHari) {
+            case 1:
+                namaHari = "Senin";
+                break;
+            case 2:
+                namaHari = "Selasa";
+                break;
+            case 3:
+                namaHari = "Rabu";
+                break;
+            case 4:
+                namaHari = "Kamis";
+                break;
+            case 5:
+                namaHari = "Jumat";
+                break;
+            case 6:
+                namaHari = "Sabtu";
+                break;
+            case 7:
+                namaHari = "Minggu";
+                break;
+            default:
+                namaHari = "Undefined, masukkan angka 1 sampai 7";
+        }
+
+        console.log(namaHari);
+    </script>
+</body>
+</html>
